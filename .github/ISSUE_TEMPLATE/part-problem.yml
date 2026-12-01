@@ -1,0 +1,71 @@
+name: A part doesn't fit or print
+description: A printed part is the wrong size, doesn't fit another part, or won't print cleanly.
+title: "[Part] "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for reporting this. The more detail you give, the faster we can find whether it's the design or the print.
+        Questions about building are better asked in Discussions.
+  - type: dropdown
+    id: version
+    attributes:
+      label: Which version?
+      options:
+        - Visual
+        - Astrograph
+        - Both or not sure
+    validations:
+      required: true
+  - type: input
+    id: part
+    attributes:
+      label: Which part?
+      description: The STL file name, as it appears in the STL Files folder.
+    validations:
+      required: true
+  - type: textarea
+    id: problem
+    attributes:
+      label: What went wrong?
+      description: What you expected, and what happened instead. If it doesn't fit, say which part it should fit and by how much it's off.
+    validations:
+      required: true
+  - type: input
+    id: printer
+    attributes:
+      label: Printer
+      placeholder: e.g. Bambu Lab P1S, Prusa MK4, Ender 3 V3
+    validations:
+      required: true
+  - type: dropdown
+    id: material
+    attributes:
+      label: Filament
+      options:
+        - PLA
+        - PLA+
+        - PETG
+        - ABS or ASA
+        - Other (say below)
+    validations:
+      required: true
+  - type: input
+    id: settings
+    attributes:
+      label: Print settings
+      description: Layer height, walls, infill, and any scaling or horizontal expansion you changed.
+      placeholder: e.g. 0.2 mm layers, 3 walls, 20% infill, 100% scale
+  - type: textarea
+    id: photos
+    attributes:
+      label: Photos
+      description: Drag photos of the part (and how it sits against the mating part) into this box.
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: Before you send
+      options:
+        - label: I printed the part at 100% scale, from the STL in this repository.
+          required: true
