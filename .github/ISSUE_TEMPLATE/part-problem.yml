@@ -7,7 +7,7 @@ body:
     attributes:
       value: |
         Thanks for reporting this. The more detail you give, the faster we can find whether it's the design or the print.
-        Questions about building are better asked in Discussions.
+        Questions about building are better asked on Discord: https://discord.gg/kwv2z3wfGd
   - type: dropdown
     id: version
     attributes:

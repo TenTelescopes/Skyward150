@@ -1,11 +1,8 @@
 blank_issues_enabled: true
 contact_links:
-  - name: Ask a build question
-    url: https://github.com/TenTelescopes/Skyward150/discussions/categories/q-a
-    about: How do I...? Which part...? Ask here and the answer helps the next builder too.
-  - name: Show your build
-    url: https://github.com/TenTelescopes/Skyward150/discussions/categories/show-and-tell
-    about: Finished one? Post photos of it.
-  - name: Chat on Discord
+  - name: Ask a build question on Discord
     url: https://discord.gg/kwv2z3wfGd
-    about: Talk to other builders and the designer.
+    about: How do I...? Which part...? Ask in #skyward-build-questions. People there have built these.
+  - name: Show your build on Discord
+    url: https://discord.gg/kwv2z3wfGd
+    about: Finished one? Post photos in #skyward-150-build-logs.
