@@ -89,7 +89,7 @@ The Astrograph version is built for long exposure astrophotography, with the [Te
 
 Deep sky images by Vasu Maini. Read how he went from the visual Skyward 150 to these in [Built, Not Bought](https://www.tentelescopes.com/post/built-not-bought).
 
-Built one? Share it in **#skyward-150-build-logs** on [Discord](https://discord.gg/kwv2z3wfGd). We'd love to see it.
+Built one? Give it its own post in **#skyward-150-builds** on [Discord](https://discord.gg/kwv2z3wfGd). We'd love to see it.
 
 ## What's in this repo
 
