@@ -29,7 +29,7 @@ It's also forever upgradeable. You can start with the visual Skyward 150, turn i
 | **Focuser** | 1.25" focuser for Newtonian telescopes |
 | **Finder** | Red dot finder |
 | **Frame (Compact)** | Four 2020 aluminum extrusions, 645 mm |
-| **Printed parts** | ABS, ASA or PETG. Supports are built into the files, so leave slicer supports off. ABS and ASA give off fumes as they print: ventilate the room, or use an enclosure with a filter |
+| **Printed parts** | ABS or ASA in an enclosed printer is recommended; PETG is also acceptable. Supports are built into the files, so leave slicer supports off. ABS and ASA give off fumes as they print: ventilate the room, or use an enclosure with a filter |
 
 > **Not safe for viewing the Sun.**
 
@@ -42,6 +42,14 @@ It's also forever upgradeable. You can start with the visual Skyward 150, turn i
 </p>
 
 The full build video walks through every step: print finishing, threaded inserts, both tripod styles, OTA assembly, balancing, collimation and red dot finder alignment.
+
+<p align="center">
+  <a href="https://youtu.be/F4SeQUh-p40?t=3552"><img src="images/gallery/skyward150-build-tube-rings.jpg" alt="Working on the pink tube rings of a Skyward 150" width="32%"></a>
+  <a href="https://youtu.be/F4SeQUh-p40?t=6060"><img src="images/gallery/skyward150-build-calipers.jpg" alt="Checking a part with calipers during the Skyward 150 build" width="32%"></a>
+  <a href="https://youtu.be/F4SeQUh-p40?t=9716"><img src="images/gallery/skyward150-build-finished.jpg" alt="A finished grey Skyward 150 on its mount, next to the build bench" width="32%"></a>
+</p>
+
+The pink tube rings, a check with the calipers, and a finished Skyward 150. Click a photo to jump to that part of the video.
 
 ## Start here
 
