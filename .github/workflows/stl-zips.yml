@@ -1,0 +1,40 @@
+# Keeps the STL zip downloads on the latest release up to date.
+# Whenever a file in "STL Files" changes on main, this rebuilds every zip listed in
+# .github/stl-zips.json and replaces the copies on the latest release. The zip names stay
+# the same, so the releases/latest/download links in the README keep working.
+# It can also be run by hand from the Actions tab (Run workflow).
+name: Update STL zips
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'STL Files/**'
+      - '.github/stl-zips.json'
+      - '.github/scripts/build_stl_zips.py'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: stl-zips
+  cancel-in-progress: true
+
+jobs:
+  zips:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Build the zips
+        run: python .github/scripts/build_stl_zips.py zips
+      - name: Replace the zips on the latest release
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          tag=$(gh release view --json tagName --jq .tagName) || { echo "No release yet, nothing to update."; exit 0; }
+          echo "Updating release $tag"
+          gh release upload "$tag" zips/*.zip --clobber
