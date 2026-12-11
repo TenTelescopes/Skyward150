@@ -46,8 +46,8 @@ The full build video walks through every step: print finishing, threaded inserts
 ## Start here
 
 1. **Watch the [build video](https://youtu.be/F4SeQUh-p40)** to see what's involved.
-2. **Check the parts.** The [sourcing guide](BOM%20and%20Print%20List/Skyward%20150%20Compact%20Sourcing%20Guide%20Jan%2013%202026.pdf) lists every screw, insert and optical part.
-3. **Print the parts.** Use the [printed parts guide](BOM%20and%20Print%20List/Skyward%20150%20Compact%20Printed%20Parts%20Guide%20Mar%2026%202025.pdf) and the STLs in [`STL Files/Skyward 150 Compact (latest design)`](STL%20Files/Skyward%20150%20Compact%20(latest%20design)). The files are oriented for printing, so load each one as it is. Print the mirror cell first to check your printer's shrinkage against the 150 mm mirror.
+2. **Check the parts.** The [sourcing guide](BOM%20and%20Print%20List/Skyward%20150%20Compact%20Sourcing%20Guide%20Dec%2010%202026.pdf) lists every screw, insert and optical part.
+3. **Print the parts.** Use the [printed parts guide](BOM%20and%20Print%20List/Skyward%20150%20Compact%20Printed%20Parts%20Guide%20Dec%2010%202026.pdf) and the STLs in [`STL Files/Skyward 150 Compact (latest design)`](STL%20Files/Skyward%20150%20Compact%20(latest%20design)). The files are oriented for printing, so load each one as it is. Print the mirror cell first to check your printer's shrinkage against the 150 mm mirror.
 4. **Get the optics and hardware.** Source them yourself, or get the [Skyward 150 complete optics and hardware kit](https://tundra3d.ca/products/skyward-150-telescope-kit?utm_source=github&utm_medium=referral&utm_campaign=readme). It includes the mirrors, focuser, aluminum frame, finder, collimator and all the hardware.
 5. **Build it.** For the Compact, follow the build video. The [assembly manual](Manuals/Skyward%20150%20Assembly%20Manual%20v0.1f.pdf) covers the Original design.
 6. **Ask questions** in [#skyward-build-questions on Discord](https://discord.gg/kwv2z3wfGd). People there have built these.
