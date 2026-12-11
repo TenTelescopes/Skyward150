@@ -11,6 +11,7 @@
 
 <p align="center">
   <a href="https://youtu.be/F4SeQUh-p40">Build video</a> ·
+  <a href="https://github.com/TenTelescopes/Skyward150/releases/latest/download/Skyward_150_Compact_STL_Files.zip">STL files (zip)</a> ·
   <a href="Manuals/Skyward%20150%20Assembly%20Manual%20v0.1f.pdf">Assembly manual</a> ·
   <a href="https://discord.gg/kwv2z3wfGd">Discord</a> ·
   <a href="https://tundra3d.ca/products/skyward-150-telescope-kit?utm_source=github&utm_medium=referral&utm_campaign=readme">Get a kit</a>
@@ -29,7 +30,7 @@ It's also forever upgradeable. You can start with the visual Skyward 150, turn i
 | **Focuser** | 1.25" focuser for Newtonian telescopes |
 | **Finder** | Red dot finder |
 | **Frame (Compact)** | Four 2020 aluminum extrusions, 645 mm |
-| **Printed parts** | ABS, ASA or PETG. Supports are built into the files, so leave slicer supports off. ABS and ASA give off fumes as they print: ventilate the room, or use an enclosure with a filter |
+| **Printed parts** | ABS or ASA in an enclosed printer is recommended; PETG is also acceptable. Supports are built into the files, so leave slicer supports off. ABS and ASA give off fumes as they print: ventilate the room, or use an enclosure with a filter |
 
 > **Not safe for viewing the Sun.**
 
@@ -43,11 +44,19 @@ It's also forever upgradeable. You can start with the visual Skyward 150, turn i
 
 The full build video walks through every step: print finishing, threaded inserts, both tripod styles, OTA assembly, balancing, collimation and red dot finder alignment.
 
+<p align="center">
+  <a href="https://youtu.be/F4SeQUh-p40?t=3552"><img src="images/gallery/skyward150-build-tube-rings.jpg" alt="Working on the pink tube rings of a Skyward 150" width="32%"></a>
+  <a href="https://youtu.be/F4SeQUh-p40?t=6060"><img src="images/gallery/skyward150-build-calipers.jpg" alt="Checking a part with calipers during the Skyward 150 build" width="32%"></a>
+  <a href="https://youtu.be/F4SeQUh-p40?t=9716"><img src="images/gallery/skyward150-build-finished.jpg" alt="A finished grey Skyward 150 on its mount, next to the build bench" width="32%"></a>
+</p>
+
+The pink tube rings, a check with the calipers, and a finished Skyward 150. Click a photo to jump to that part of the video.
+
 ## Start here
 
 1. **Watch the [build video](https://youtu.be/F4SeQUh-p40)** to see what's involved.
 2. **Check the parts.** The [sourcing guide](BOM%20and%20Print%20List/Skyward%20150%20Compact%20Sourcing%20Guide%20Dec%2010%202026.pdf) lists every screw, insert and optical part.
-3. **Print the parts.** Use the [printed parts guide](BOM%20and%20Print%20List/Skyward%20150%20Compact%20Printed%20Parts%20Guide%20Dec%2010%202026.pdf) and the STLs in [`STL Files/Skyward 150 Compact (latest design)`](STL%20Files/Skyward%20150%20Compact%20(latest%20design)). The files are oriented for printing, so load each one as it is. Print the mirror cell first to check your printer's shrinkage against the 150 mm mirror.
+3. **Print the parts.** Use the [printed parts guide](BOM%20and%20Print%20List/Skyward%20150%20Compact%20Printed%20Parts%20Guide%20Dec%2010%202026.pdf) and the Compact STLs. Download them all in one file, [Skyward_150_Compact_STL_Files.zip](https://github.com/TenTelescopes/Skyward150/releases/latest/download/Skyward_150_Compact_STL_Files.zip), or browse [`STL Files/Skyward 150 Compact (latest design)`](STL%20Files/Skyward%20150%20Compact%20(latest%20design)). The files are oriented for printing, so load each one as it is. Print the mirror cell first to check your printer's shrinkage against the 150 mm mirror.
 4. **Get the optics and hardware.** Source them yourself, or get the [Skyward 150 complete optics and hardware kit](https://tundra3d.ca/products/skyward-150-telescope-kit?utm_source=github&utm_medium=referral&utm_campaign=readme). It includes the mirrors, focuser, aluminum frame, finder, collimator and all the hardware.
 5. **Build it.** For the Compact, follow the build video. The [assembly manual](Manuals/Skyward%20150%20Assembly%20Manual%20v0.1f.pdf) covers the Original design.
 6. **Ask questions** in [#skyward-build-questions on Discord](https://discord.gg/kwv2z3wfGd). People there have built these.
@@ -93,6 +102,8 @@ Built one? Give it its own post in **#skyward-150-builds** on [Discord](https://
 
 ## What's in this repo
 
+Each design's STL files are also a single zip download on the [Releases page](https://github.com/TenTelescopes/Skyward150/releases/latest), along with the guides, the manual and the CAD: [Compact](https://github.com/TenTelescopes/Skyward150/releases/latest/download/Skyward_150_Compact_STL_Files.zip), [Original](https://github.com/TenTelescopes/Skyward150/releases/latest/download/Skyward_150_Original_STL_Files.zip), [Astrograph OTA (alpha)](https://github.com/TenTelescopes/Skyward150/releases/latest/download/Skyward_150_Astrograph_OTA_alpha_STL_Files.zip) and [tools, accessories and community mods](https://github.com/TenTelescopes/Skyward150/releases/latest/download/Skyward_150_Tools_Accessories_and_Mods_STL_Files.zip).
+
 | Folder | What's inside |
 |---|---|
 | [`STL Files/Skyward 150 Compact (latest design)`](STL%20Files/Skyward%20150%20Compact%20(latest%20design)) | The current design. Start here. |
@@ -103,6 +114,10 @@ Built one? Give it its own post in **#skyward-150-builds** on [Discord](https://
 | [`BOM and Print List`](BOM%20and%20Print%20List) | Sourcing guide and printed parts guides |
 | [`Manuals`](Manuals) | Assembly manual for the Original design |
 | [`CAD Files`](CAD%20Files) | Source CAD for the Compact design |
+
+## Push-To app
+
+[Skyward Push-To](https://github.com/TenTelescopes/skyward-pushto) is a free phone app that rides on the telescope and shows you which way to push to find your target. It's set up for the Skyward 150 Compact and the Skyward 200 Visual, and works with any hand-guided telescope. It's in beta, so we'd love to hear how it goes. [Try it on a phone](https://tentelescopes.github.io/skyward-pushto/).
 
 ## License
 
