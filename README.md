@@ -12,7 +12,6 @@
 <p align="center">
   <a href="https://youtu.be/F4SeQUh-p40">Build video</a> ·
   <a href="https://github.com/TenTelescopes/Skyward150/releases/latest/download/Skyward_150_Compact_STL_Files.zip">STL files (zip)</a> ·
-  <a href="Manuals/Skyward%20150%20Assembly%20Manual%20v0.1f.pdf">Assembly manual</a> ·
   <a href="https://discord.gg/kwv2z3wfGd">Discord</a> ·
   <a href="https://tundra3d.ca/products/skyward-150-telescope-kit?utm_source=github&utm_medium=referral&utm_campaign=readme">Get a kit</a>
 </p>
@@ -58,7 +57,7 @@ The pink tube rings, a check with the calipers, and a finished Skyward 150. Clic
 2. **Check the parts.** The [sourcing guide](BOM%20and%20Print%20List/Skyward%20150%20Compact%20Sourcing%20Guide%20Dec%2010%202026.pdf) lists every screw, insert and optical part.
 3. **Print the parts.** Use the [printed parts guide](BOM%20and%20Print%20List/Skyward%20150%20Compact%20Printed%20Parts%20Guide%20Dec%2010%202026.pdf) and the Compact STLs. Download them all in one file, [Skyward_150_Compact_STL_Files.zip](https://github.com/TenTelescopes/Skyward150/releases/latest/download/Skyward_150_Compact_STL_Files.zip), or browse [`STL Files/Skyward 150 Compact (latest design)`](STL%20Files/Skyward%20150%20Compact%20(latest%20design)). The files are oriented for printing, so load each one as it is. Print the mirror cell first to check your printer's shrinkage against the 150 mm mirror.
 4. **Get the optics and hardware.** Source them yourself, or get the [Skyward 150 complete optics and hardware kit](https://tundra3d.ca/products/skyward-150-telescope-kit?utm_source=github&utm_medium=referral&utm_campaign=readme). It includes the mirrors, focuser, aluminum frame, finder, collimator and all the hardware.
-5. **Build it.** For the Compact, follow the build video. The [assembly manual](Manuals/Skyward%20150%20Assembly%20Manual%20v0.1f.pdf) covers the Original design.
+5. **Build it.** Follow the [build video](https://youtu.be/F4SeQUh-p40). It covers every step.
 6. **Ask questions** in [#skyward-build-questions on Discord](https://discord.gg/kwv2z3wfGd). People there have built these.
 
 ## Gallery
@@ -111,7 +110,6 @@ Each design's STL files are also a single zip download on the [Releases page](ht
 | [`STL Files/Community Mods`](STL%20Files/Community%20Mods) | Add-ons made by the community |
 | [`STL Files/Tools`](STL%20Files/Tools) and [`Other Accessories`](STL%20Files/Other%20Accessories) | Build tools and extras |
 | [`BOM and Print List`](BOM%20and%20Print%20List) | Sourcing guide and printed parts guides |
-| [`Manuals`](Manuals) | Assembly manual for the Original design |
 | [`CAD Files`](CAD%20Files) | Source CAD for the Compact design |
 
 ## Push-To app
