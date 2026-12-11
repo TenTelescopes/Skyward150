@@ -102,12 +102,11 @@ Built one? Give it its own post in **#skyward-150-builds** on [Discord](https://
 
 ## What's in this repo
 
-Each design's STL files are also a single zip download on the [Releases page](https://github.com/TenTelescopes/Skyward150/releases/latest), along with the guides, the manual and the CAD: [Compact](https://github.com/TenTelescopes/Skyward150/releases/latest/download/Skyward_150_Compact_STL_Files.zip), [Original](https://github.com/TenTelescopes/Skyward150/releases/latest/download/Skyward_150_Original_STL_Files.zip), [Astrograph OTA (alpha)](https://github.com/TenTelescopes/Skyward150/releases/latest/download/Skyward_150_Astrograph_OTA_alpha_STL_Files.zip) and [tools, accessories and community mods](https://github.com/TenTelescopes/Skyward150/releases/latest/download/Skyward_150_Tools_Accessories_and_Mods_STL_Files.zip).
+Each design's STL files are also a single zip download on the [Releases page](https://github.com/TenTelescopes/Skyward150/releases/latest), along with the guides and the CAD: [Compact](https://github.com/TenTelescopes/Skyward150/releases/latest/download/Skyward_150_Compact_STL_Files.zip), [Astrograph OTA (alpha)](https://github.com/TenTelescopes/Skyward150/releases/latest/download/Skyward_150_Astrograph_OTA_alpha_STL_Files.zip) and [tools, accessories and community mods](https://github.com/TenTelescopes/Skyward150/releases/latest/download/Skyward_150_Tools_Accessories_and_Mods_STL_Files.zip).
 
 | Folder | What's inside |
 |---|---|
 | [`STL Files/Skyward 150 Compact (latest design)`](STL%20Files/Skyward%20150%20Compact%20(latest%20design)) | The current design. Start here. |
-| [`STL Files/Skyward 150 Original (legacy design 300mm bed size)`](STL%20Files/Skyward%20150%20Original%20(legacy%20design%20300mm%20bed%20size)) | The original design, for printers with a 300 mm bed |
 | [`STL Files/Skyward 150 Astrograph OTA (alpha)`](STL%20Files/Skyward%20150%20Astrograph%20OTA%20(alpha)) | An early astrophotography version of the tube |
 | [`STL Files/Community Mods`](STL%20Files/Community%20Mods) | Add-ons made by the community |
 | [`STL Files/Tools`](STL%20Files/Tools) and [`Other Accessories`](STL%20Files/Other%20Accessories) | Build tools and extras |
