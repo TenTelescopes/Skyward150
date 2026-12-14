@@ -31,7 +31,7 @@ It's also forever upgradeable. You can start with the visual Skyward 150, turn i
 | **Frame (Compact)** | Four 2020 aluminum extrusions, 645 mm |
 | **Printed parts** | ABS or ASA in an enclosed printer is recommended; PETG is also acceptable. Supports are built into the files, so leave slicer supports off. ABS and ASA give off fumes as they print: ventilate the room, or use an enclosure with a filter |
 
-> **Not safe for viewing the Sun.**
+> **Never point it at the Sun without a proper solar filter over the front of the telescope.** The manual shows how to fit one.
 
 ## Watch the build
 
@@ -54,10 +54,10 @@ The pink tube rings, a check with the calipers, and a finished Skyward 150. Clic
 ## Start here
 
 1. **Watch the [build video](https://youtu.be/F4SeQUh-p40)** to see what's involved.
-2. **Check the parts.** The [sourcing guide](BOM%20and%20Print%20List/Skyward%20150%20Compact%20Sourcing%20Guide%20Dec%2010%202026.pdf) lists every screw, insert and optical part.
-3. **Print the parts.** Use the [printed parts guide](BOM%20and%20Print%20List/Skyward%20150%20Compact%20Printed%20Parts%20Guide%20Dec%2010%202026.pdf) and the Compact STLs. Download them all in one file, [Skyward_150_Compact_STL_Files.zip](https://github.com/TenTelescopes/Skyward150/releases/latest/download/Skyward_150_Compact_STL_Files.zip), or browse [`STL Files/Skyward 150 Compact (latest design)`](STL%20Files/Skyward%20150%20Compact%20(latest%20design)). The files are oriented for printing, so load each one as it is. Print the mirror cell first to check your printer's shrinkage against the 150 mm mirror.
+2. **Check the parts.** The [sourcing guide](https://github.com/TenTelescopes/Skyward150/releases/latest/download/Skyward_150_Compact_Sourcing_Guide.pdf) lists every screw, insert and optical part.
+3. **Print the parts.** Use the [printed parts guide](https://github.com/TenTelescopes/Skyward150/releases/latest/download/Skyward_150_Compact_Printed_Parts_Guide.pdf) and the Compact STLs. Download them all in one file, [Skyward_150_Compact_STL_Files.zip](https://github.com/TenTelescopes/Skyward150/releases/latest/download/Skyward_150_Compact_STL_Files.zip), or browse [`STL Files/Skyward 150 Compact (latest design)`](STL%20Files/Skyward%20150%20Compact%20(latest%20design)). The files are oriented for printing, so load each one as it is. Print the mirror cell first to check your printer's shrinkage against the 150 mm mirror.
 4. **Get the optics and hardware.** Source them yourself, or get the [Skyward 150 complete optics and hardware kit](https://tundra3d.ca/products/skyward-150-telescope-kit?utm_source=github&utm_medium=referral&utm_campaign=readme). It includes the mirrors, focuser, aluminum frame, finder, collimator and all the hardware.
-5. **Build it.** Follow the [build video](https://youtu.be/F4SeQUh-p40). It covers every step.
+5. **Build it.** Follow the [assembly manual (PDF)](https://github.com/TenTelescopes/Skyward150/releases/latest/download/Skyward_150_Compact_Assembly_Manual.pdf) step by step, with the [build video](https://youtu.be/F4SeQUh-p40) alongside. Teaching a class or running a club build? Use the [Teacher Edition (PDF)](https://github.com/TenTelescopes/Skyward150/releases/latest/download/Skyward_150_Compact_Teacher_Edition.pdf).
 6. **Ask questions** in [#skyward-build-questions on Discord](https://discord.gg/kwv2z3wfGd). People there have built these.
 
 ## Gallery
