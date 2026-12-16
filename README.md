@@ -121,6 +121,8 @@ Each design's STL files are also a single zip download on the [Releases page](ht
 
 These designs are licensed under the [Creative Commons Attribution–NonCommercial 4.0 International License](https://creativecommons.org/licenses/by-nc/4.0/).
 
+**Remixing?** Credit Ten Telescopes and link back to [github.com/TenTelescopes/Skyward150](https://github.com/TenTelescopes/Skyward150). We love seeing what people make, so share it on [Discord](https://discord.gg/kwv2z3wfGd) too.
+
 You are free to:
 
 - Download, modify, and use for personal, non‑commercial purposes.

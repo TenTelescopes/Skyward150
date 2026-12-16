@@ -1,0 +1,49 @@
+name: A mistake in a manual or guide
+description: A step, picture, part name, page reference or quantity is wrong or unclear.
+title: "[Manual] "
+labels: ["documentation"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for pointing this out. Every fix makes the next build easier.
+        Stuck on a step and need help now? Ask on Discord: https://discord.gg/kwv2z3wfGd
+  - type: dropdown
+    id: document
+    attributes:
+      label: Which document?
+      options:
+        - Assembly manual
+        - Teacher Edition
+        - Printed parts guide
+        - Sourcing guide
+        - Packing list
+        - This README
+        - Something else (say below)
+    validations:
+      required: true
+  - type: input
+    id: revision
+    attributes:
+      label: Revision
+      description: Printed on the cover or in the file name, if you know it.
+      placeholder: e.g. Rev03
+  - type: input
+    id: where
+    attributes:
+      label: Page and step
+      placeholder: e.g. page 26, step 4
+    validations:
+      required: true
+  - type: textarea
+    id: problem
+    attributes:
+      label: What's wrong or unclear?
+      description: What it says now, and what you think it should say.
+    validations:
+      required: true
+  - type: textarea
+    id: photos
+    attributes:
+      label: Photos or screenshots
+      description: Optional. Drag them into this box.
