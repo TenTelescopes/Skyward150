@@ -10,6 +10,7 @@
 </p>
 
 <p align="center">
+  <a href="https://github.com/TenTelescopes/Skyward150/releases/latest/download/Skyward_150_Compact_Assembly_Manual.pdf">Manual (PDF)</a> ·
   <a href="https://youtu.be/F4SeQUh-p40">Build video</a> ·
   <a href="https://github.com/TenTelescopes/Skyward150/releases/latest/download/Skyward_150_Compact_STL_Files.zip">STL files (zip)</a> ·
   <a href="https://discord.gg/kwv2z3wfGd">Discord</a> ·
@@ -112,9 +113,9 @@ Each design's STL files are also a single zip download on the [Releases page](ht
 | [`BOM and Print List`](BOM%20and%20Print%20List) | Sourcing guide and printed parts guides |
 | [`CAD Files`](CAD%20Files) | Source CAD for the Compact design |
 
-## Push-To app
+## Ten Push app
 
-[Skyward Push-To](https://github.com/TenTelescopes/skyward-pushto) is a free phone app that rides on the telescope and shows you which way to push to find your target. It's set up for the Skyward 150 Compact and the Skyward 200 Visual, and works with any hand-guided telescope. It's in beta, so we'd love to hear how it goes. [Try it on a phone](https://tentelescopes.github.io/skyward-pushto/).
+[Ten Push](https://github.com/TenTelescopes/ten-push) is a free phone app that rides on the telescope and shows you which way to push to find your target. It's set up for the Skyward 150 Compact and the Skyward 200 Visual, and works on any telescope with a phone attached. It's in beta, so we'd love to hear how it goes. [Try it on a phone](https://push.tentelescopes.com/).
 
 ## License
 
