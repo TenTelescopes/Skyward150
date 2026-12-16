@@ -81,6 +81,17 @@ Skywards out under the sky and on the bench.
   <img src="images/gallery/skyward150-pink-teal-side.jpg" alt="Printed Skyward 150 Compact in pink and teal, side view in the workshop" width="32%">
 </p>
 
+### Builds
+
+Builders putting their own Skyward 150s together, and students setting them up in the park.
+
+<p align="center">
+  <img src="images/gallery/skyward150-builds-niece.jpg" alt="A young builder holding up her Skyward 150 tube frame, with the pink rocker box on the bench" width="24%">
+  <img src="images/gallery/skyward150-builds-pink-mount.jpg" alt="A builder fitting the knobs to a pink Skyward 150 part" width="24%">
+  <img src="images/gallery/skyward150-builds-green-tube.jpg" alt="A builder working on a lime green Skyward 150 tube" width="24%">
+  <img src="images/gallery/skyward150-builds-students-park.jpg" alt="Students setting up a row of colourful Skyward 150s in a park" width="24%">
+</p>
+
 ### The Skyward 150 Astrograph
 
 The Astrograph version is built for long exposure astrophotography, with the [Ten Telescopes 2" focuser](https://github.com/TenTelescopes/Ten-Telescopes-2-Inch-Focuser) and room for an autofocuser. The early tube design is in [`STL Files/Skyward 150 Astrograph OTA (alpha)`](STL%20Files/Skyward%20150%20Astrograph%20OTA%20(alpha)).
