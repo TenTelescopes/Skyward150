@@ -73,12 +73,12 @@ Skywards out under the sky and on the bench.
 </p>
 <p align="center">
   <img src="images/gallery/skyward150-snowy-stargazing.jpg" alt="A snowy public stargazing night with Skyward 150s" width="32%">
-  <img src="images/gallery/skyward150-fitting-focuser.jpg" alt="Fitting the focuser and red dot finder to a Skyward 150 Visual" width="32%">
-  <img src="images/gallery/skyward150-compact-bench.jpg" alt="A Skyward 150 Visual tube coming together on the bench" width="32%">
+  <img src="images/gallery/skyward150-fitting-focuser.jpg" alt="Fitting the focuser and red dot finder to a Skyward 150" width="32%">
+  <img src="images/gallery/skyward150-compact-bench.jpg" alt="A Skyward 150 tube coming together on the bench" width="32%">
 </p>
 <p align="center">
-  <img src="images/gallery/skyward150-pink-teal-front.jpg" alt="Printed Skyward 150 Visual in pink and teal, front view" width="32%">
-  <img src="images/gallery/skyward150-pink-teal-side.jpg" alt="Printed Skyward 150 Visual in pink and teal, side view in the workshop" width="32%">
+  <img src="images/gallery/skyward150-pink-teal-front.jpg" alt="Printed Skyward 150 in pink and teal, front view" width="32%">
+  <img src="images/gallery/skyward150-pink-teal-side.jpg" alt="Printed Skyward 150 in pink and teal, side view in the workshop" width="32%">
 </p>
 
 ### Builds
