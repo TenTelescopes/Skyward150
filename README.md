@@ -6,7 +6,7 @@
 
 <p align="center">
   <strong>A 150 mm Newtonian telescope you can 3D print and build yourself.</strong><br>
-  Free to build, from <a href="https://www.tentelescopes.com">Ten Telescopes</a> in Guelph, Ontario.
+  Free to build. Part of <a href="https://www.tentelescopes.com">Ten Telescopes</a> in Guelph, Ontario. Start here: <a href="https://www.tentelescopes.com/?utm_source=github&utm_medium=referral&utm_campaign=start_here">tentelescopes.com</a>
 </p>
 
 <p align="center">
@@ -53,14 +53,15 @@ The full build video walks through every step: print finishing, threaded inserts
 
 The pink tube rings, a check with the calipers, and a finished Skyward 150. Click a photo to jump to that part of the video.
 
-## Start here
+## Build one
 
-1. **Watch the [build video](https://youtu.be/F4SeQUh-p40)** to see what's involved.
-2. **Check the parts.** The [sourcing guide](https://github.com/TenTelescopes/Skyward150/releases/latest/download/Skyward_150_Visual_Sourcing_Guide.pdf) lists every screw, insert and optical part.
-3. **Print the parts.** Use the [printed parts guide](https://github.com/TenTelescopes/Skyward150/releases/latest/download/Skyward_150_Visual_Printed_Parts_Guide.pdf) and the Visual STLs. Download them all in one file, [Skyward_150_Visual_STL_Files.zip](https://github.com/TenTelescopes/Skyward150/releases/latest/download/Skyward_150_Visual_STL_Files.zip), or browse [`STL Files/Skyward 150 Visual (latest design)`](STL%20Files/Skyward%20150%20Visual%20(latest%20design)). The files are oriented for printing, so load each one as it is. Want the parts already laid out? On [MakerWorld](https://makerworld.com/en/models/3827810-skyward-150-compact-3d-printed-telescope) and [Printables](https://www.printables.com/model/1960107-skyward-150-visual-3d-printed-telescope) they come arranged on build plates with print settings, ready to open in your slicer and print. The STL zip has every part if you'd rather arrange them yourself. Print the mirror cell first to check your printer's shrinkage against the 150 mm mirror.
-4. **Get the optics and hardware.** Source them yourself, or get the [Skyward 150 complete optics and hardware kit](https://tundra3d.ca/products/skyward-150-telescope-kit?utm_source=github&utm_medium=referral&utm_campaign=readme). It includes the mirrors, focuser, aluminum frame, finder, collimator and all the hardware.
-5. **Build it.** Follow the [assembly manual (PDF)](https://github.com/TenTelescopes/Skyward150/releases/latest/download/Skyward_150_Visual_Assembly_Manual.pdf) step by step, with the [build video](https://youtu.be/F4SeQUh-p40) alongside. Teaching a class or running a club build? Use the [Teacher Edition (PDF)](https://github.com/TenTelescopes/Skyward150/releases/latest/download/Skyward_150_Visual_Teacher_Edition.pdf). The Teacher Edition is locked with a password. Email admin@tentelescopes.com with your name and your school or club, and we will send it to you.
-6. **Ask questions** in [#skyward-build-questions on Discord](https://discord.gg/kwv2z3wfGd). People there have built these.
+1. **Choose.** Watch the [build video](https://youtu.be/F4SeQUh-p40) to see what's involved, and check the [sourcing guide](https://github.com/TenTelescopes/Skyward150/releases/latest/download/Skyward_150_Visual_Sourcing_Guide.pdf). It lists every screw, insert and optical part.
+2. **Print.** Use the [printed parts guide](https://github.com/TenTelescopes/Skyward150/releases/latest/download/Skyward_150_Visual_Printed_Parts_Guide.pdf) and the Visual STLs. Download them all in one file, [Skyward_150_Visual_STL_Files.zip](https://github.com/TenTelescopes/Skyward150/releases/latest/download/Skyward_150_Visual_STL_Files.zip), or browse [`STL Files/Skyward 150 Visual (latest design)`](STL%20Files/Skyward%20150%20Visual%20(latest%20design)). The files are oriented for printing, so load each one as it is. Want the parts already laid out? On [MakerWorld](https://makerworld.com/en/models/3827810-skyward-150-compact-3d-printed-telescope) and [Printables](https://www.printables.com/model/1960107-skyward-150-visual-3d-printed-telescope) they come arranged on build plates with print settings, ready to open in your slicer and print. The STL zip has every part if you'd rather arrange them yourself. Print the mirror cell first to check your printer's shrinkage against the 150 mm mirror.
+
+   Source the optics and hardware yourself, or get a [Ten Telescopes kit](https://tundra3d.ca/products/skyward-150-telescope-kit?utm_source=github&utm_medium=referral&utm_campaign=readme), sold at tundra3d.ca. It includes the mirrors, focuser, aluminum frame, finder, collimator and all the hardware. You print the parts or have them printed.
+3. **Build.** Follow the [assembly manual (PDF)](https://github.com/TenTelescopes/Skyward150/releases/latest/download/Skyward_150_Visual_Assembly_Manual.pdf) step by step, with the [build video](https://youtu.be/F4SeQUh-p40) alongside. Teaching a class or running a club build? Use the [Teacher Edition (PDF)](https://github.com/TenTelescopes/Skyward150/releases/latest/download/Skyward_150_Visual_Teacher_Edition.pdf). The Teacher Edition is locked with a password. Email admin@tentelescopes.com with your name and your school or club, and we will send it to you.
+4. **Observe.** With your phone on the telescope, use [Ten Push](https://push.tentelescopes.com/), a free phone app that shows where to point it, to find your first targets.
+5. **Share.** Ask questions in #skyward-build-questions and post your finished telescope in #skyward-150-builds on [Discord](https://discord.gg/kwv2z3wfGd). People there have built these. If your school blocks Discord, email admin@tentelescopes.com.
 
 ## Gallery
 
@@ -124,9 +125,14 @@ Each design's STL files are also a single zip download on the [Releases page](ht
 | [`BOM and Print List`](BOM%20and%20Print%20List) | Sourcing guide and printed parts guides |
 | [`CAD Files`](CAD%20Files) | Source CAD for the Visual design |
 
-## Ten Push app
+## Part of Ten Telescopes
 
-[Ten Push](https://github.com/TenTelescopes/ten-push) is a free phone app that rides on the telescope and shows you which way to push to find your target. It's set up for the Skyward 150 Visual and the Skyward 200 Visual, and works on any telescope with a phone attached. It's in beta, so we'd love to hear how it goes. [Try it on a phone](https://push.tentelescopes.com/).
+- **Hardware:** the [Skyward 150](https://github.com/TenTelescopes/Skyward150), the [Skyward 200](https://github.com/TenTelescopes/Skyward200) and the [2 inch focuser](https://github.com/TenTelescopes/Ten-Telescopes-2-Inch-Focuser), free to build. Ten Telescopes kits, sold at [tundra3d.ca](https://tundra3d.ca/?utm_source=github&utm_medium=referral&utm_campaign=readme), have the optics and hardware. You print the parts or have them printed.
+- **Software:** [Ten Push](https://github.com/TenTelescopes/ten-push), a free phone app that shows where to point the telescope. Made for the Skywards, and works on any telescope with a phone attached. In beta. [Try it on a phone](https://push.tentelescopes.com/).
+- **Documentation:** a step by step manual for each design, and a Teacher Edition for classes and clubs.
+- **Community:** people who have built these answer questions and share their builds on [Discord](https://discord.gg/kwv2z3wfGd).
+
+Start here: [tentelescopes.com](https://www.tentelescopes.com/?utm_source=github&utm_medium=referral&utm_campaign=start_here)
 
 ## License
 
