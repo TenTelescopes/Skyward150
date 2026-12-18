@@ -6,7 +6,7 @@
 
 <p align="center">
   <strong>A 150 mm Newtonian telescope you can 3D print and build yourself.</strong><br>
-  Free to build. Part of <a href="https://www.tentelescopes.com">Ten Telescopes</a> in Guelph, Ontario. Start here: <a href="https://www.tentelescopes.com/?utm_source=github&utm_medium=referral&utm_campaign=start_here">tentelescopes.com</a>
+  Free to build. Part of <a href="https://www.tentelescopes.com">Ten Telescopes</a> in Guelph, Ontario. Start here: <a href="https://www.tentelescopes.com/start-here?utm_source=github&utm_medium=referral&utm_campaign=start_here">tentelescopes.com</a>
 </p>
 
 <p align="center">
@@ -132,7 +132,7 @@ Each design's STL files are also a single zip download on the [Releases page](ht
 - **Documentation:** a step by step manual for each design, and a Teacher Edition for classes and clubs.
 - **Community:** people who have built these answer questions and share their builds on [Discord](https://discord.gg/kwv2z3wfGd).
 
-Start here: [tentelescopes.com](https://www.tentelescopes.com/?utm_source=github&utm_medium=referral&utm_campaign=start_here)
+Start here: [tentelescopes.com](https://www.tentelescopes.com/start-here?utm_source=github&utm_medium=referral&utm_campaign=start_here)
 
 ## License
 
